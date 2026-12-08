@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07T19:56:56+08:00",
+  "updated_at": "2026-12-08T07:59:44+08:00",
   "muse": {
     "plan": "Power",
-    "weekly_used_pct": 44,
-    "weekly_reset": "2026-12-07T20:00:00+08:00",
-    "weekly_reset_label": "12/7 週一 20:00 重置",
+    "weekly_used_pct": 2,
+    "weekly_reset": "2026-12-14T20:00:00+08:00",
+    "weekly_reset_label": "12/14 週一 20:00 重置",
     "extra_used_pct": 1,
     "extra_tokens_left": 989000000,
     "extra_tokens_left_label": "約 989M tokens"
